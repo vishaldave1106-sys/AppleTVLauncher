@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AppleTV Launcher</string>
+    <string name="accessibility_desc">Redirects Home button to AppleTV Launcher and opens the Fire OS side menu on 3-lines Menu press.</string>
+</resources>
